@@ -1,6 +1,6 @@
 # Objetivos
 
-Este documento tem como objetivo especificar as características do projeto AdoPet. São apresentadas informações de suas funcionalidades, ambiente de desenvolvimento e uso, escopo, de modo a descrever de forma clara e objetiva a finalidade da concepção deste projeto.
+Este documento tem como objetivo especificar as características do projeto AdoPet. São apresentadas informações de suas funcionalidades, escopo e não escopo, de modo a descrever de forma clara e objetiva a finalidade da concepção deste projeto.
 
 # Escopo
 
